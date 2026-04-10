@@ -1,0 +1,1036 @@
+description,category
+Uber Eats order,food and dining
+Starbucks coffee,food and dining
+McDonalds drive thru,food and dining
+Dinner at Luigis,food and dining
+KFC delivery,food and dining
+Subway sandwich,food and dining
+Dominos Pizza,food and dining
+Local Bakery,food and dining
+Amazon order,shopping
+Walmart supercenter,shopping
+Target store,shopping
+Zara clothing,shopping
+Apple Store online,shopping
+Nike shoes,shopping
+Best Buy electronics,shopping
+IKEA furniture,shopping
+Uber Trip San Francisco,transport
+Shell Gas Station,transport
+City Transit Bus pass,transport
+Amtrak Train Ticket,transport
+Lyft Ride,transport
+Chevron fuel,transport
+Downtown Parking Garage,transport
+Car Maintenance Auto Shop,transport
+peo tv,entertainment
+dialog tv,entertainment
+Netflix Subscription,entertainment
+Spotify Premium,entertainment
+AMC Theatres movie,entertainment
+Steam Games purchase,entertainment
+Disney+ monthly,entertainment
+Playstation Store,entertainment
+Concert tickets,entertainment
+Hulu streaming,entertainment
+CVS Pharmacy meds,medicine
+Walgreens,medicine
+Dr. Smith Consultation,medicine
+City Hospital copay,medicine
+Dental Checkup,medicine
+Quest Diagnostics lab,medicine
+Eye exam optical,medicine
+First Aid supplies,medicine
+Electric Bill CEB,bills
+City Water Utility,bills
+Comcast Internet broadband,bills
+Verizon Wireless mobile,bills
+Trash Collection fee,bills
+AT&T phone bill,bills
+National Gas company,bills
+Home WiFi subscription,bills
+Employer Salary Direct Deposit,income
+Freelance Upwork Payment,income
+Dividend Check,income
+Venmo transfer from John,income
+fixed deposit interest,income
+Tax Refund IRS,income
+Fiverr earnings,income
+Monthly salary,income
+Cash deposit,income
+Bonus payout,income
+Planet Fitness Gym,other
+Charity Donation,other
+Petco dog food,other
+Local Barbershop haircut,other
+Library Fine,other
+Laundry mat,other
+Post office shipping,other
+Hardware store supplies,other
+repair,other
+restaurant,food and dining
+cafe,food and dining
+bakery,food and dining
+pizza,food and dining
+burger,food and dining
+rice,food and dining
+kottu,food and dining
+tea,food and dining
+coffee,food and dining
+juice,food and dining
+snack,food and dining
+lunch,food and dining
+dinner,food and dining
+breakfast,food and dining
+takeaway,food and dining
+uber eats,food and dining
+pickme food,food and dining
+delivery,food and dining
+biryani,food and dining
+supermarket,food and dining
+keells,food and dining
+cargills,food and dining
+arpico,food and dining
+lanka,food and dining
+grocery,food and dining
+vegetable,food and dining
+fruit,food and dining
+meat,food and dining
+fish,food and dining
+bread,food and dining
+milk,food and dining
+yogurt,food and dining
+rice bag,food and dining
+oil,food and dining
+hospital,medicine
+clinic,medicine
+doctor,medicine
+pharmacy,medicine
+medicine,medicine
+lab,medicine
+test,medicine
+x-ray,medicine
+scan,medicine
+dental,medicine
+optical,medicine
+vitamin,medicine
+therapy,medicine
+insurance claim,medicine
+mall,shopping
+store,shopping
+shop,shopping
+amazon,shopping
+daraz,shopping
+fashion,shopping
+clothes,shopping
+shoes,shopping
+bag,shopping
+electronics,shopping
+phone,shopping
+laptop,shopping
+gadget,shopping
+accessory,shopping
+cosmetics,shopping
+makeup,shopping
+bus,transport
+train,transport
+tuk,transport
+uber,transport
+pickme,transport
+taxi,transport
+parking,transport
+highway,transport
+expressway,transport
+ticket,transport
+fare,transport
+reload,bills
+top up,transport
+metro,transport
+ride,transport
+fuel,transport
+petrol,transport
+diesel,transport
+gas,transport
+cpc,transport
+ceypetco,transport
+ioc,transport
+shell,transport
+service station,transport
+octane,transport
+movie,entertainment
+cinema,entertainment
+netflix,entertainment
+spotify,entertainment
+concert,entertainment
+game,entertainment
+steam,entertainment
+playstation,entertainment
+event,entertainment
+theatre,entertainment
+music,entertainment
+subscription,entertainment
+bill,bills
+invoice,bills
+fine,bills
+penalty,bills
+late fee,bills
+charge,bills
+statement,bills
+fee,bills
+service fee,bills
+tax,bills
+vat,bills
+levy,bills
+municipal,bills
+council,bills
+stamp duty,bills
+parking ticket,bills
+toll,bills
+electricity,bills
+ceb,bills
+water,bills
+nwsdb,bills
+internet bill,bills
+dialog,bills
+mobitel,bills
+hutch,bills
+airtel,bills
+sltn,bills
+wifi,bills
+data,bills
+phone bill,bills
+gas cylinder,utilities
+rent,utilities
+lease,other
+landlord,other
+boarding,other
+hostel,other
+apartment,other
+room,other
+deposit,other
+advance,other
+maintenance fee,other
+condo fee,other
+housing,other
+school,other
+tuition,other
+course,other
+class,other
+exam,other
+book,other
+stationery,other
+university,other
+college,other
+lms,other
+training,other
+workshop,other
+seminar,other
+hotel,other
+flight,other
+airline,other
+booking,other
+agoda,other
+airbnb,other
+visa,other
+passport,other
+tour,other
+trip,other
+airport,other
+luggage,other
+car sparepart,utilities
+liquor,food and dining
+whisky,food and dining
+arrack,food and dining
+Sushi Palace dinner,food and dining
+Taco Bell order,food and dining
+Burger King combo,food and dining
+Pizza Hut delivery,food and dining
+Panera Bread,food and dining
+Chipotle meal,food and dining
+Dunkin Donuts,food and dining
+Chick-fil-A,food and dining
+Olive Garden dinner,food and dining
+Five Guys burger,food and dining
+Panda Express,food and dining
+Popeyes chicken,food and dining
+Wendy's order,food and dining
+Cold Stone ice cream,food and dining
+Jamba Juice,food and dining
+Red Lobster dinner,food and dining
+IHOP breakfast,food and dining
+Denny's meal,food and dining
+Applebees dinner,food and dining
+TGI Fridays,food and dining
+Outback Steakhouse,food and dining
+Cheesecake Factory,food and dining
+Buffalo Wild Wings,food and dining
+Wingstop order,food and dining
+Jersey Mikes sub,food and dining
+Jimmy Johns delivery,food and dining
+Papa Johns pizza,food and dining
+Little Caesars pizza,food and dining
+Sonic Drive-In,food and dining
+Dairy Queen,food and dining
+Baskin Robbins,food and dining
+Krispy Kreme donuts,food and dining
+Tim Hortons coffee,food and dining
+Peets Coffee,food and dining
+Dutch Bros Coffee,food and dining
+Noodles and Company,food and dining
+Qdoba Mexican,food and dining
+Culvers burger,food and dining
+Shake Shack,food and dining
+Smashburger,food and dining
+In-N-Out Burger,food and dining
+Whataburger,food and dining
+Hardees meal,food and dining
+Carl's Jr,food and dining
+Jack in the Box,food and dining
+El Pollo Loco,food and dining
+Waba Grill,food and dining
+Habit Burger,food and dining
+Street food stall,food and dining
+Local diner breakfast,food and dining
+Noodle house,food and dining
+Roti shop,food and dining
+Hoppers restaurant,food and dining
+Dhal curry meal,food and dining
+Fried rice takeaway,food and dining
+Kottu roti restaurant,food and dining
+Lamprais restaurant,food and dining
+String hoppers,food and dining
+Egg fried rice,food and dining
+Nasi goreng,food and dining
+Pad Thai restaurant,food and dining
+Pho noodle soup,food and dining
+Dim sum restaurant,food and dining
+Shawarma wrap,food and dining
+Falafel wrap,food and dining
+Kebab shop,food and dining
+Samosa snack,food and dining
+Vadai snack,food and dining
+Pittu meal,food and dining
+Milk rice,food and dining
+Fish curry meal,food and dining
+Prawn dish,food and dining
+Crab curry,food and dining
+BBQ dinner,food and dining
+Grilled chicken meal,food and dining
+Soup restaurant,food and dining
+Salad bar,food and dining
+Vegan restaurant,food and dining
+Organic cafe,food and dining
+Smoothie bar,food and dining
+Bubble tea shop,food and dining
+Boba tea,food and dining
+Fresh juice bar,food and dining
+Lemonade stand,food and dining
+Coconut water stall,food and dining
+King coconut,food and dining
+Fruit stall,food and dining
+Mango dessert,food and dining
+Ice cream parlour,food and dining
+Dessert cafe,food and dining
+Cake shop,food and dining
+Pastry shop,food and dining
+Donut shop,food and dining
+Waffles cafe,food and dining
+Crepe stall,food and dining
+Pancake house,food and dining
+Candy store,food and dining
+Chocolate shop,food and dining
+Imported snacks,food and dining
+Chips and beverages,food and dining
+Canned food,food and dining
+Instant noodles pack,food and dining
+Beer purchase,food and dining
+Wine bottle,food and dining
+Spirits purchase,food and dining
+Soft drink,food and dining
+Energy drink,food and dining
+Water bottle,food and dining
+Daraz online order,shopping
+eBay purchase,shopping
+Shopify store,shopping
+Etsy handmade,shopping
+Flipkart order,shopping
+Myntra fashion,shopping
+H&M clothing,shopping
+Uniqlo store,shopping
+Gap clothing,shopping
+Forever 21,shopping
+Old Navy,shopping
+Banana Republic,shopping
+Levi jeans,shopping
+Adidas shoes,shopping
+Puma sports,shopping
+Reebok footwear,shopping
+New Balance shoes,shopping
+Vans shoes,shopping
+Converse sneakers,shopping
+Under Armour,shopping
+Columbia sportswear,shopping
+North Face jacket,shopping
+Patagonia gear,shopping
+REI outdoor store,shopping
+Sports Authority,shopping
+Dick's Sporting Goods,shopping
+Home Depot tools,shopping
+Lowes hardware,shopping
+Bed Bath Beyond,shopping
+Williams Sonoma,shopping
+Pottery Barn,shopping
+Crate and Barrel,shopping
+West Elm furniture,shopping
+Ashley Furniture,shopping
+Wayfair online,shopping
+Overstock furniture,shopping
+Macys department,shopping
+Nordstrom clothing,shopping
+Bloomingdales,shopping
+Saks Fifth Avenue,shopping
+Neiman Marcus,shopping
+TJ Maxx,shopping
+Marshalls store,shopping
+Ross Dress for Less,shopping
+Burlington coat,shopping
+Dollar Tree,shopping
+Dollar General,shopping
+Five Below,shopping
+Costco wholesale,shopping
+Sams Club,shopping
+BJs Wholesale,shopping
+Trader Joes,shopping
+Whole Foods Market,shopping
+Sprouts Farmers,shopping
+Aldi groceries,shopping
+Lidl store,shopping
+Publix supermarket,shopping
+Kroger store,shopping
+Safeway groceries,shopping
+Albertsons market,shopping
+Giant Food,shopping
+Stop and Shop,shopping
+Wegmans grocery,shopping
+Meijer store,shopping
+HEB grocery,shopping
+Winn-Dixie,shopping
+Food Lion,shopping
+Piggly Wiggly,shopping
+Stationery store,shopping
+Office Depot,shopping
+Staples office,shopping
+Michael's craft store,shopping
+Hobby Lobby,shopping
+Jo-Ann fabrics,shopping
+Sephora makeup,shopping
+Ulta Beauty,shopping
+MAC cosmetics,shopping
+Bath and Body Works,shopping
+Victoria's Secret,shopping
+Jewelry store,shopping
+Watch shop,shopping
+Sunglasses purchase,shopping
+Handbag store,shopping
+Wallet purchase,shopping
+Belt purchase,shopping
+Hat shop,shopping
+Scarf purchase,shopping
+Gloves store,shopping
+Toy store,shopping
+Kids clothing,shopping
+Baby items,shopping
+Pet supplies store,shopping
+Book store,shopping
+Music store,shopping
+Art supply store,shopping
+Camera store,shopping
+Computer accessories,shopping
+Mouse and keyboard,shopping
+External hard drive,shopping
+USB flash drive,shopping
+Headphones purchase,shopping
+Speaker purchase,shopping
+Smart watch,shopping
+Tablet purchase,shopping
+Phone case,shopping
+Screen protector,shopping
+Charger cable,shopping
+Power bank,shopping
+Pickme cab,transport
+PickMe car,transport
+Uber Pool,transport
+Uber Black,transport
+Lyft XL,transport
+Grab ride,transport
+OLA cab,transport
+Rapido bike,transport
+Meru cabs,transport
+Airport taxi,transport
+Train monthly pass,transport
+Railway ticket,transport
+Bus monthly pass,transport
+Bus ticket,transport
+Tuk tuk ride,transport
+Three-wheeler fare,transport
+Intercity bus,transport
+Long distance train,transport
+Ferry ticket,transport
+Water taxi,transport
+Boat ride,transport
+Helicopter ride,transport
+Motorcycle rental,transport
+Car rental,transport
+Hertz rental,transport
+Enterprise car rental,transport
+Avis car hire,transport
+Budget car rental,transport
+Zipcar sharing,transport
+Turo car share,transport
+Parking meter,transport
+Parking fine,transport
+Valet parking,transport
+Multi-storey parking,transport
+Highway toll,transport
+Expressway toll,transport
+Bridge toll,transport
+E-pass recharge,transport
+Sathosa petrol,transport
+Ceypetco fuel,transport
+IOC petrol,transport
+Lanka IOC diesel,transport
+CPC fuel,transport
+Octane petrol fill,transport
+Super diesel,transport
+Auto gas fill,transport
+Engine oil change,transport
+Tire service,transport
+Puncture repair,transport
+Car wash,transport
+Vehicle service,transport
+Oil filter change,transport
+Brake service,transport
+Battery replacement,transport
+Towing service,transport
+Roadside assistance,transport
+Vehicle inspection,transport
+Driving lesson,transport
+Road tax payment,transport
+Vehicle insurance,transport
+Registration renewal,transport
+Number plate fee,transport
+Emission test,transport
+Fitness certificate,transport
+CCTV footage request,transport
+Lost card bus,transport
+Monthly train pass,transport
+Weekly bus pass,transport
+Student bus pass,transport
+Senior citizen bus pass,transport
+Apple TV+ subscription,entertainment
+Amazon Prime Video,entertainment
+YouTube Premium,entertainment
+Crunchyroll anime,entertainment
+HBO Max subscription,entertainment
+Paramount+ streaming,entertainment
+Peacock streaming,entertainment
+Discovery+ channel,entertainment
+ESPN+ sports,entertainment
+DAZN sports streaming,entertainment
+Twitch subscription,entertainment
+Patreon creator support,entertainment
+OnlyFans subscription,entertainment
+Audible audiobooks,entertainment
+Kindle Unlimited,entertainment
+Comic book store,entertainment
+Board game purchase,entertainment
+Card game purchase,entertainment
+Xbox Game Pass,entertainment
+Nintendo Switch game,entertainment
+PC game purchase,entertainment
+In-app game purchase,entertainment
+Mobile game coins,entertainment
+VR experience,entertainment
+Escape room,entertainment
+Mini golf,entertainment
+Bowling alley,entertainment
+Laser tag arena,entertainment
+Trampoline park,entertainment
+Amusement park ticket,entertainment
+Theme park entry,entertainment
+Water park ticket,entertainment
+Zoo entry,entertainment
+Aquarium ticket,entertainment
+Museum entry,entertainment
+Art gallery visit,entertainment
+Science exhibition,entertainment
+Live comedy show,entertainment
+Stand-up comedy ticket,entertainment
+Theatre play ticket,entertainment
+Opera ticket,entertainment
+Ballet performance,entertainment
+Dance show,entertainment
+Magic show,entertainment
+Circus ticket,entertainment
+Sports match ticket,entertainment
+Cricket match ticket,entertainment
+Football match ticket,entertainment
+Basketball game ticket,entertainment
+Tennis match ticket,entertainment
+Rugby match ticket,entertainment
+Golf club fee,entertainment
+Swimming pool entry,entertainment
+Rock climbing gym,entertainment
+Yoga class,entertainment
+Zumba class,entertainment
+Dance class fee,entertainment
+Karaoke bar,entertainment
+Night club entry,entertainment
+Bar tab,entertainment
+Pub night out,entertainment
+Casino gambling,entertainment
+Lottery ticket,entertainment
+Scratch card,entertainment
+Bingo hall,entertainment
+Photography session,entertainment
+Video rental,entertainment
+Podcast subscription,entertainment
+News app subscription,entertainment
+Online course Netflix,entertainment
+Language learning app,entertainment
+Headspace meditation,entertainment
+Calm app subscription,entertainment
+Asana fitness app,entertainment
+Peloton subscription,entertainment
+Noom wellness,entertainment
+Apollo Pharmacy,medicine
+Keells pharmacy,medicine
+Cargills pharmacy,medicine
+Osusala pharmacy,medicine
+Osu pharmacy,medicine
+Asiri Hospital,medicine
+Nawaloka Hospital,medicine
+Durdans Hospital,medicine
+Lanka Hospital,medicine
+General Hospital,medicine
+Teaching Hospital,medicine
+District Hospital,medicine
+Base Hospital,medicine
+Divisional Hospital,medicine
+MOH office,medicine
+Family health clinic,medicine
+Specialist consultation,medicine
+Paediatric doctor,medicine
+Gynaecologist visit,medicine
+Orthopaedic consultation,medicine
+Neurologist visit,medicine
+Cardiologist check,medicine
+Dermatologist visit,medicine
+Psychiatrist session,medicine
+Psychologist session,medicine
+Ophthalmologist visit,medicine
+ENT specialist,medicine
+Urologist consultation,medicine
+Physiotherapy session,medicine
+Occupational therapy,medicine
+Speech therapy,medicine
+Nutritionist consultation,medicine
+Dietician visit,medicine
+Ambulance service,medicine
+Emergency room visit,medicine
+ICU charges,medicine
+Ward admission,medicine
+Surgery charges,medicine
+Anaesthesia fee,medicine
+Blood test,medicine
+Urine test,medicine
+Stool test,medicine
+COVID test,medicine
+PCR test,medicine
+Antigen test,medicine
+MRI scan,medicine
+CT scan,medicine
+Ultrasound scan,medicine
+ECG test,medicine
+Echo test,medicine
+Biopsy procedure,medicine
+Endoscopy,medicine
+Colonoscopy,medicine
+Eye test,medicine
+Vision test,medicine
+Glasses purchase,medicine
+Contact lenses,medicine
+Hearing aid,medicine
+Dental filling,medicine
+Tooth extraction,medicine
+Root canal,medicine
+Teeth cleaning,medicine
+Braces fitting,medicine
+Dentures,medicine
+Antibiotic course,medicine
+Pain killer,medicine
+Blood pressure meds,medicine
+Diabetes medication,medicine
+Cholesterol medicine,medicine
+Thyroid medicine,medicine
+Asthma inhaler,medicine
+Allergy medicine,medicine
+Antacid medicine,medicine
+Cough syrup,medicine
+Flu medicine,medicine
+Fever medicine,medicine
+Vitamin C supplement,medicine
+Vitamin D supplement,medicine
+Multivitamin pack,medicine
+Iron supplement,medicine
+Calcium supplement,medicine
+Protein powder,medicine
+Fish oil capsules,medicine
+Probiotic supplement,medicine
+Zinc tablets,medicine
+Magnesium supplement,medicine
+Health insurance premium,medicine
+Medical insurance claim,medicine
+Life insurance medical,medicine
+Travel health insurance,medicine
+Vaccination fee,medicine
+Flu shot,medicine
+COVID vaccine,medicine
+Typhoid vaccine,medicine
+Hepatitis vaccine,medicine
+Rabies vaccine,medicine
+Yellow fever vaccine,medicine
+Child immunisation,medicine
+Maternity check,medicine
+Antenatal care,medicine
+Postpartum care,medicine
+Newborn screening,medicine
+Pediatric checkup,medicine
+School health check,medicine
+Occupational health,medicine
+CEB electricity bill,bills
+LECO electricity,bills
+Water board bill,bills
+NWSDB water bill,bills
+Dialog broadband,bills
+SLT broadband,bills
+Mobitel data bill,bills
+Hutch mobile bill,bills
+Airtel bill,bills
+Postpaid phone bill,bills
+Prepaid top up,bills
+Home phone bill,bills
+Fixed line bill,bills
+Internet data plan,bills
+Fiber optic bill,bills
+Satellite TV bill,bills
+Cable TV subscription,bills
+DTH recharge,bills
+PEO TV bill,bills
+Dialog TV bill,bills
+City gas ,utilities
+LP gas ,utilities
+Litro gas,utilities
+Laugfs gas,utilities
+Municipal council rates,bills
+Property tax,bills
+Land tax,bills
+Building tax,bills
+Assessment tax,bills
+Vehicle license fee,bills
+Vehicle permit,bills
+Import duty,bills
+Customs charge,bills
+Airport tax,bills
+Income tax,bills
+Company tax,bills
+VAT payment,bills
+NBT payment,bills
+Stamp duty payment,bills
+Legal fee,bills
+Court fee,bills
+Notary fee,bills
+Bank charge,bills
+Account maintenance,utilities
+ATM fee,bills
+Wire transfer fee,bills
+SWIFT charge,bills
+Late payment fine,bills
+Credit card fee,bills
+Loan processing fee,bills
+Mortgage fee,bills
+Insurance premium,bills
+Home insurance,bills
+Car insurance,bills
+Health insurance,bills
+Life insurance,bills
+Travel insurance,bills
+Fire insurance,bills
+Flood insurance,bills
+Contents insurance,bills
+Pet insurance,bills
+Business insurance,bills
+Professional indemnity,bills
+Public liability,bills
+Rent payment,utilities
+Monthly rent,utilities
+House rent,utilities
+Apartment rent,utilities
+Room rent,utilities
+Boarding fee,utilities
+Hostel fee,utilities
+Condominium fee,utilities
+Service charge,utilities
+Maintenance charge,utilities
+Building maintenance,utilities
+Swimming pool maintenance,utilities
+Garden maintenance,utilities
+Security guard fee,utilities
+CCTV maintenance,utilities
+Elevator maintenance,utilities
+Generator fuel,utilities
+Generator maintenance,utilities
+Solar panel service,utilities
+Water pump service,utilities
+Plumbing repair,utilities
+Electrical repair,utilities
+Air conditioning service,utilities
+Refrigerator repair,utilities
+Washing machine repair,utilities
+Water heater service,utilities
+Gas stove repair,utilities
+Home repair work,utilities
+Roof repair,utilities
+Wall painting,utilities
+Floor tiling,utilities
+Window repair,utilities
+Door repair,utilities
+Lock replacement,utilities
+Key cutting,utilities
+Pest control,utilities
+Cleaning service,utilities
+House cleaning,utilities
+Laundry service,utilities
+Ironing service,utilities
+Maid service,utilities
+Garbage collection,utilities
+Waste disposal,utilities
+Recycling fee,utilities
+Septic tank service,utilities
+Chimney cleaning,utilities
+Carpet cleaning,utilities
+Curtain cleaning,utilities
+Car spareparts,utilities
+Battery for car,utilities
+Spark plugs,utilities
+Brake pads,utilities
+Air filter,utilities
+Fuel filter,utilities
+Clutch repair,utilities
+Gearbox service,utilities
+Suspension repair,utilities
+Exhaust repair,utilities
+Radiator service,utilities
+Coolant refill,utilities
+Windshield repair,utilities
+Wiper blades,utilities
+Headlight bulb,utilities
+Indicator bulb,utilities
+Monthly salary credit,income
+Weekly wages,income
+Part time salary,income
+Contract payment,income
+Consulting fee,income
+Project payment,income
+Freelance design,income
+Freelance writing,income
+Freelance coding,income
+Upwork earnings,income
+Fiverr gig payment,income
+Toptal income,income
+Remote work payment,income
+Online tutoring income,income
+YouTube ad revenue,income
+Blog income,income
+Affiliate commission,income
+Referral bonus,income
+Sign up bonus,income
+Performance bonus,income
+Annual bonus,income
+Festival bonus,income
+Sales commission,income
+Incentive payment,income
+Overtime pay,income
+Holiday pay,income
+Allowance payment,income
+Travel allowance,income
+Food allowance,income
+Medical allowance,income
+Housing allowance,income
+Vehicle allowance,income
+Pension income,income
+Retirement fund,income
+EPF withdrawal,income
+ETF payment,income
+Gratuity payment,income
+Provident fund,income
+Rental income,income
+Property rental,income
+Subletting income,income
+Airbnb income,income
+Shop rental,income
+Land rental,income
+Equipment rental,income
+Vehicle rental income,income
+Dividend income,income
+Stock dividend,income
+Mutual fund dividend,income
+Interest income,income
+Bank interest,income
+Fixed deposit interest,income
+Savings interest,income
+Treasury bill income,income
+Bond interest,income
+Crypto profit,income
+Stock profit,income
+Capital gain,income
+Investment return,income
+Insurance claim payout,income
+Lottery winning,income
+Prize money,income
+Award money,income
+Grant received,income
+Scholarship,income
+Bursary payment,income
+Government allowance,income
+Samurdhi payment,income
+Child benefit,income
+Maternity benefit,income
+Unemployment benefit,income
+Disability benefit,income
+Social welfare,income
+Gym membership,other
+Fitness club,other
+Sports club fee,other
+Cricket club,other
+Football club,other
+Swimming club,other
+Tennis club,other
+Yoga studio,other
+Pilates studio,other
+CrossFit gym,other
+Personal trainer,other
+Sports equipment,other
+Fitness tracker,other
+Pet food,other
+Dog food,other
+Cat food,other
+Pet grooming,other
+Vet visit,other
+Pet vaccination,other
+Pet toys,other
+Aquarium supplies,other
+Bird cage,other
+Fish food,other
+Haircut,other
+Hair color,other
+Hair treatment,other
+Hair extension,other
+Barbershop,other
+Salon visit,other
+Nail salon,other
+Manicure,other
+Pedicure,other
+Spa treatment,other
+Massage parlour,other
+Facial treatment,other
+Waxing service,other
+Threading,other
+Beauty treatment,other
+Makeup service,other
+Wedding makeup,other
+Bridal package,other
+Wedding planning,other
+Wedding venue,other
+Wedding catering,other
+Wedding flowers,other
+Wedding cake,other
+Wedding photography,other
+Wedding videography,other
+Wedding invitations,other
+Wedding decor,other
+Honeymoon booking,other
+Baby shower,other
+Birthday party,other
+Birthday cake,other
+Party supplies,other
+Balloon decorations,other
+Gift purchase,other
+Gift wrapping,other
+Greeting card,other
+Flowers delivery,other
+Valentine gift,other
+Christmas gift,other
+New Year gift,other
+Charity donation,other
+Religious donation,other
+Church offering,other
+Temple donation,other
+Mosque donation,other
+NGO contribution,other
+Crowdfunding donation,other
+School fees,other
+Tuition fees,other
+University fees,other
+College fees,other
+Exam fees,other
+Registration fees,other
+Library fees,other
+Lab fees,other
+Sports fees,other
+Activity fees,other
+Study materials,other
+Textbooks,other
+Stationery purchase,other
+School uniform,other
+Backpack purchase,other
+Online course fee,other
+Certification fee,other
+Training course,other
+Workshop fee,other
+Seminar registration,other
+Conference fee,other
+Professional membership,other
+Club membership,other
+Association fee,other
+Subscription fee,other
+Hotel stay,other
+Resort booking,other
+Guesthouse,other
+Hostel booking,other
+Airbnb stay,other
+Villa rental,other
+Camping site,other
+Flight booking,other
+Domestic flight,other
+International flight,other
+Business class ticket,other
+Economy ticket,other
+Airline baggage fee,other
+Airport lounge,other
+Travel visa fee,other
+Passport renewal,other
+Travel insurance,other
+Tour package,other
+Holiday package,other
+Sightseeing tour,other
+Guided tour,other
+Day trip,other
+Cruise booking,other
+Train tour,other
+Bus tour,other
+Travel agent fee,other
+Currency exchange,other
+Foreign exchange,other
+Travel SIM card,other
+Roaming charges,other
