@@ -137,7 +137,7 @@ export function TransactionForm({ onClose, onSubmit, initialData = null }) {
                 required>
 
                 <option value="">Select Category</option>
-                <option value="food">Food & Dining</option>
+                <option value="food and dining">Food & Dining</option>
                 <option value="shopping">Shopping</option>
                 <option value="transport">Transport</option>
                 <option value="utilities">Utilities</option>
