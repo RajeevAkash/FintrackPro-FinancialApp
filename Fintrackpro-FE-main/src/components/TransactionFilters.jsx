@@ -26,7 +26,7 @@ export function TransactionFilters({ filters, onFilterChange }) {
           className="pl-9 pr-8 py-2 bg-white border border-slate-200 rounded-xl text-sm font-medium text-slate-700 focus:border-mint-500 focus:ring-2 focus:ring-mint-200 outline-none appearance-none cursor-pointer hover:border-slate-300">
 
           <option value="all">All Categories</option>
-          <option value="food">Food</option>
+          <option value="food and dining">Food and Dining</option>
           <option value="shopping">Shopping</option>
           <option value="transport">Transport</option>
           <option value="utilities">Utilities</option>
