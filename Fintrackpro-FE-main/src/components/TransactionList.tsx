@@ -30,7 +30,7 @@ export interface Transaction {
 
 const getCategoryIcon = (category: string) => {
   switch (category) {
-    case 'food':
+    case 'food and dining':
       return <Coffee className="w-5 h-5 text-orange-500" />;
     case 'shopping':
       return <ShoppingBag className="w-5 h-5 text-purple-500" />;
@@ -47,7 +47,7 @@ const getCategoryIcon = (category: string) => {
 
 const getCategoryBg = (category: string) => {
   switch (category) {
-    case 'food':
+    case 'food and dining':
       return 'bg-orange-100';
     case 'shopping':
       return 'bg-purple-100';
